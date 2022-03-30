@@ -1,5 +1,5 @@
 Questa e' la Pagina di Configurazione di LightFight. Qui troverete tutte le informazioni relative alle voci del config.yml del plugin e alle sue feature. E' consigliato leggere con molta attenzione cosi' da capire come settare correttamente i valori per il plugin. In alternativa, ogni chiave e' disposta di commenti per ricordarvi il suo funzionamento e come eventualmente cambiarla.
-Potete cambiare ogni opzione in questa pagina usando il comando in gioco [/lightfight set](https://github.com/Fulminazzo/LightFight-IT/wiki/Commands#set)
+Potete cambiare ogni opzione in questa pagina usando il comando in gioco [/lightfight set](https://github.com/Fulminazzo/LightFight-IT/wiki/Comandi#set)
 
 | Opzioni |
 | ------- |
@@ -46,7 +46,7 @@ Potete cambiare ogni opzione in questa pagina usando il comando in gioco [/light
 | [ignored-projectiles](#ignored-projectiles) |
  
 ## auto-update
-Il plugin aggiornera' automaticamente tutti i suoi file di configurazione periodicamente. Se non gradisci questo comportamento, puoi disattivarlo impostando il valore su  ```false```. Il reload puo' anche essere effettuato manualmente usando il comando [/lightfight reload](https://github.com/Fulminazzo/LightFight-IT/wiki/Commands#lightfight-reload).
+Il plugin aggiornera' automaticamente tutti i suoi file di configurazione periodicamente. Se non gradisci questo comportamento, puoi disattivarlo impostando il valore su  ```false```. Il reload puo' anche essere effettuato manualmente usando il comando [/lightfight reload](https://github.com/Fulminazzo/LightFight-IT/wiki/Comandi#lightfight-reload).
 
 ## player-ct
 Questo valore abilita o disabilita il combat tag per i giocatori. Se impostato su  ```false```, colpire un player **NON** mettera' gli attaccanti e la vittima in combattimento.
@@ -175,7 +175,7 @@ Se [barrier-type](#barrier-type) e' impostata su  ```BLOCK```, qui e' possibile 
 ## timer-message
 speficia come volete mostrare il messaggio del timer in gioco. Ci sono quattro opzioni disponibili:
 - ```ACTIONBAR```: mostra una ActionBar sopra l'hotbar del giocatore;
-- ```PROGRESS```: mostra il progresso sopra l'hotbar del player (controllare il [messages.yml](https://github.com/Fulminazzo/LightFight-IT/wiki/Messages) per modificare i caratteri del Progresso);
+- ```PROGRESS```: mostra il progresso sopra l'hotbar del player (controllare il [messages.yml](https://github.com/Fulminazzo/LightFight-IT/wiki/Messaggi) per modificare i caratteri del Progresso);
 - ```BOSSBAR```: mostra una BossBar nella parte superiore dello schermo;
 - ```NONE```: non mostra nulla.
 
