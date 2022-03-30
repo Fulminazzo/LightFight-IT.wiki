@@ -36,6 +36,7 @@ Potete cambiare ogni opzione in questa pagina usando il comando in gioco [/light
 | [barriers](#barriers) |
 | [barrier-type](#barrier-type) |
 | [barrier-block](#barrier-block) |
+| [barrier-radius](#barrier-radius) |
 | [timer-message](#timer-message) |
 | [bossbar-color](#bossbar-color) |
 | [broadcast-message](#broadcast-message) |
@@ -170,7 +171,10 @@ Qui e' possibile specificare in che modo si vuole bloccare il giocatore che prov
 - ```NONE```: impedisce l'accesso al giocatore nell'area.
 
 ## barrier-block
-Se [barrier-type](#barrier-type) e' impostata su  ```BLOCK```, qui e' possibile specificare quale blocco.Si tenga a mente che alcuni blocchi (come RED_STAINED_GLASS) non saranno disponibili in alcune versioni.
+Se [barrier-type](#barrier-type) e' impostata su  ```BLOCK```, qui e' possibile specificare quale blocco. Si tenga a mente che alcuni blocchi (come RED_STAINED_GLASS) non saranno disponibili in alcune versioni.
+
+## barrier-radius
+Se [barrier-type](#barrier-type) e' impostata su  ```BLOCK```, qui e' possibile specificare la dimensione del muro.
 
 ## timer-message
 speficia come volete mostrare il messaggio del timer in gioco. Ci sono quattro opzioni disponibili:
